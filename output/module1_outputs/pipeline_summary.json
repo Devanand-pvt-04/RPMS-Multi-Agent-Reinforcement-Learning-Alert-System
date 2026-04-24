@@ -1,0 +1,50 @@
+{
+  "total_rows": 216357,
+  "total_subjects": 17,
+  "datasets": [
+    "ppg_dalia",
+    "wesad"
+  ],
+  "heart_rate_bpm": {
+    "mean": 73.04,
+    "min": 24.0,
+    "max": 153.6,
+    "null_%": 0.0
+  },
+  "respiration_bpm": {
+    "mean": 17.73,
+    "min": 4.0,
+    "max": 40.0,
+    "null_%": 0.0
+  },
+  "temperature_c": {
+    "mean": 32.88,
+    "min": 26.27,
+    "max": 36.45,
+    "null_%": 0.0
+  },
+  "mews_distributions": {
+    "heart_rate": {
+      "-1": 7225,
+      "0": 122961,
+      "1": 11035,
+      "2": 15587,
+      "3": 21147,
+      "4": 38402
+    },
+    "respiration_rate": {
+      "-1": 25963,
+      "0": 129542,
+      "1": 22394,
+      "2": 18977,
+      "3": 13141,
+      "4": 6340
+    },
+    "temperature_c": {
+      "-1": 2152,
+      "0": 194898,
+      "1": 8879,
+      "2": 10428
+    }
+  }
+}

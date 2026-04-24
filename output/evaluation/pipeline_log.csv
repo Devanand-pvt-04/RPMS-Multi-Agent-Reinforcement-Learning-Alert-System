@@ -1,0 +1,21 @@
+timestamp,reading_idx,heart_rate,respiration_rate,temperature_c,composite_mews,escalation_level,patient_alert,alert_vitals,triggered_rule,cooperative_score
+22:26:15,1,37.06896551724138,21.034269696787028,31.895,2,2,True,respiration_rate,Rule 4: max action=2 (respiration_rate),0.9999
+22:26:15,2,30.0,19.16932907348243,31.89,0,0,False,,All vitals normal,1.0
+22:26:16,3,55.65217391304348,21.55148254021636,31.875000000000004,2,2,True,respiration_rate,Rule 4: max action=2 (respiration_rate),0.9999
+22:26:16,4,61.935483870967744,23.933636006950284,31.87,2,2,True,respiration_rate,Rule 4: max action=2 (respiration_rate),0.9999
+22:26:17,5,98.46153846153848,26.31578947368421,31.885,2,2,True,respiration_rate,Rule 4: max action=2 (respiration_rate),1.0
+22:26:17,6,65.08474576271186,23.16583912611718,31.875000000000004,2,2,True,respiration_rate,Rule 4: max action=2 (respiration_rate),0.9999
+22:26:18,7,48.607594936708864,20.01588877855015,31.885,5,4,True,heart_rate;respiration_rate,Sustained: respiration_rate alerted 5/5 readings,0.9998
+22:26:18,8,49.23076923076923,16.86593843098312,31.86,3,3,True,heart_rate,Rule 1: heart_rate action=3 (MET>=3),1.0
+22:26:19,9,54.08450704225352,13.715988083416088,31.88,1,1,False,,Rule 5: max action=1 -- low concern,0.9999
+22:26:19,10,65.08474576271186,10.566037735849056,31.89,1,1,False,,Rule 5: max action=1 -- low concern,1.0
+22:26:20,11,112.94117647058825,10.547625422144565,31.875000000000004,3,2,True,heart_rate,Rule 4: max action=2 (heart_rate),1.0
+22:26:20,12,137.14285714285714,10.529213108440072,31.885,4,3,True,heart_rate,Rule 1: heart_rate action=3 (MET>=3),1.0
+22:26:21,13,119.09774436090224,10.51080079473558,31.875000000000004,3,2,True,heart_rate,Rule 4: max action=2 (heart_rate),1.0
+22:26:21,14,101.05263157894736,10.492388481031089,31.885,2,1,False,,Rule 5: max action=1 -- low concern,1.0
+22:26:22,15,85.33333333333333,10.473976167326596,31.875000000000004,1,1,False,,Rule 5: max action=1 -- low concern,1.0
+22:26:22,16,72.45283018867924,10.455563853622106,31.87,1,1,False,,Rule 5: max action=1 -- low concern,1.0
+22:26:23,17,60.95238095238095,19.943969733398298,31.87,0,0,False,,All vitals normal,1.0
+22:26:23,18,67.36842105263158,29.43237561317449,31.885,3,3,True,respiration_rate,Rule 1: respiration_rate action=3 (MET>=3),1.0
+22:26:24,19,66.20689655172414,31.290773441946364,31.875000000000004,3,3,True,respiration_rate,Rule 1: respiration_rate action=3 (MET>=3),1.0
+22:26:24,20,103.7837837837838,33.149171270718234,31.855,4,3,True,respiration_rate,Rule 1: respiration_rate action=3 (MET>=3),1.0
